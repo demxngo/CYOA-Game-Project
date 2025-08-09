@@ -10,7 +10,7 @@ let b2Button;
 let nextButton;
 let screen = 0;
 
-//Mild
+/* COLOURS */
 let bgColor = "teal";
 let buttonColor = "lavender";
 
